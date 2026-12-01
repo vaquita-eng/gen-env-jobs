@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:04:43+00:00",
+ "updated": "2026-12-01T08:00:23+00:00",
  "sites": {
   "ILO": {
    "ok": true,
@@ -9,13 +9,13 @@
   },
   "ITU": {
    "ok": true,
-   "count": 21,
+   "count": 23,
    "pending": 0,
    "baseline_done": true
   },
   "WHO": {
    "ok": true,
-   "count": 1,
+   "count": 3,
    "pending": 0,
    "baseline_done": true
   },
@@ -26,13 +26,13 @@
   },
   "UNOPS": {
    "ok": true,
-   "count": 6,
+   "count": 7,
    "pending": 0,
    "baseline_done": true
   },
   "UNITAR": {
    "ok": true,
-   "count": 4,
+   "count": 3,
    "pending": 0,
    "baseline_done": true
   },
@@ -161,7 +161,7 @@
   },
   "Climate Action Accelerator": {
    "ok": true,
-   "count": 2,
+   "count": 3,
    "pending": 0,
    "baseline_done": true
   },
@@ -179,7 +179,7 @@
   },
   "État de Genève (ge.ch)": {
    "ok": true,
-   "count": 19,
+   "count": 16,
    "pending": 0,
    "baseline_done": true
   },
@@ -207,19 +207,119 @@
   },
   "WIPO": {
    "ok": true,
-   "count": 11,
+   "count": 12,
    "pending": 0,
    "baseline_done": true
   }
  },
  "jobs": [
   {
+   "id": "1220a4192751",
+   "site": "État de Genève (ge.ch)",
+   "title": "Adjointe administrative ou adjoint administratif",
+   "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2450",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "d24ea8f73ade",
+   "site": "État de Genève (ge.ch)",
+   "title": "Secrétaire 3 (auxiliaire)",
+   "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2404",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "49de627a2222",
+   "site": "World Economic Forum",
+   "title": "Senior Manager, Marketing Services and Brand",
+   "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/New-York/Senior-Manager--Marketing-Services-and-Brand_R4373",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "4e9c5cc02b79",
+   "site": "World Economic Forum",
+   "title": "ECP Spring 2027 – Outcome Based Care Initiative Centre for Health and Healthcare",
+   "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/New-York/ECP-Spring-2027---Outcome-Based-Care-Initiative-Centre-for-Health-and-Healthcare_R4390",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "87dd9a6b5529",
+   "site": "World Economic Forum",
+   "title": "Analyst, Bioeconomy",
+   "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Specialist--Bioeconomy-Initiative_R4299",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "bc5f0f4cc607",
+   "site": "WIPO",
+   "title": "Program Officer",
+   "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26325-TA&tz=GMT%2B00%3A00&tzname=UTC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "18d7edca5612",
+   "site": "WHO",
+   "title": "General Service (GS) Roster for G4 and G5 Standard Positions",
+   "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604759&tz=GMT%2B00%3A00&tzname=UTC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "91c900d82ce7",
+   "site": "WHO",
+   "title": "General Service (GS) Roster for Assistant to ADG/EXD and Senior Assistant to Director G6",
+   "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604839&tz=GMT%2B00%3A00&tzname=UTC",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "f33f2c20ef4c",
+   "site": "UNOPS",
+   "title": "Advisor, Strategic Communications",
+   "url": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Strategic-Communications/5351",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "e1b8a0ac1bd7",
+   "site": "Climate Action Accelerator",
+   "title": "STAGIAIRE ANALYSE DE L'EMPREINTE CARBONE & MODÉLISATION 2027 1S",
+   "url": "https://caa.recruitee.com/o/stagiaire-analyse-de-lempreinte-carbone-modelisation-2027-1s",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "active": true,
+   "baseline": false
+  },
+  {
    "id": "4073486e01d7",
    "site": "ITU",
    "title": "Unpaid Internship - AI and Smart Sustainable Cities Communications intern",
    "url": "https://jobs.itu.int/job/Geneva-Unpaid-Internship-AI-and-Smart-Sustainable-Cities-Communications-intern/1362095155/",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -229,7 +329,7 @@
    "title": "Gestionnaire en logistique",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2438",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -239,7 +339,7 @@
    "title": "Apprentie agente ou apprenti agent d'exploitation CFC option conciergerie",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2433",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -249,7 +349,7 @@
    "title": "Senior Associate, Content & Insights, Global Shapers Community",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Senior-Associate--Content---Insights--Global-Shapers-Community_R4385",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -259,7 +359,7 @@
    "title": "Associate Program Officer",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26319-FIT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -269,7 +369,7 @@
    "title": "Application Operations Analyst",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26339-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -279,7 +379,7 @@
    "title": "Advisor, Programme Management",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Programme-Management/5288",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -289,7 +389,7 @@
    "title": "Intern, Finance Business Process Excellence & Automation",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3905?c=iata",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -299,7 +399,7 @@
    "title": "Assistant Audit Operations",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3894?c=iata",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -309,7 +409,7 @@
    "title": "Health Programme Intern 2027",
    "url": "https://caa.recruitee.com/o/health-programme-intern-2027",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -320,7 +420,7 @@
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2431",
    "first_seen": "2026-11-26",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -329,7 +429,7 @@
    "title": "Directrice ou Directeur de région EO",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2421",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -339,7 +439,7 @@
    "title": "Roster of Consultants - Health Financing",
    "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604941&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -349,7 +449,7 @@
    "title": "Commis-e administratif/ve 4",
    "url": "https://jobs.unige.ch/www/wd_portal.show_job?p_web_site_id=1&p_web_page_id=76530",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -359,7 +459,7 @@
    "title": "2 postes Commis-e administratif-ve 5 (gestionnaire) de 70 à 80% - SPMI 115648",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2349",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -369,7 +469,7 @@
    "title": "Directrice générale adjointe ou Directeur général adjoint",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2423",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -389,7 +489,7 @@
    "title": "Assistant technique CFP",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2360",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -400,7 +500,7 @@
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Communications-Specialist--Foundations_R4282-1",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -410,7 +510,7 @@
    "url": "https://unitar.org/vacancy-announcements/traineeship-multilateral-diplomacy-programme-field-visits-and-online-training-programmes/442",
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -419,7 +519,7 @@
    "title": "Head of Science",
    "url": "https://hrms.iucn.org/iresy/index.cfm?event=vac.show&vacId=11834&lang=en",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -429,7 +529,7 @@
    "title": "Unpaid Internship - Internships & Partnerships Process Innovation and AI Intern",
    "url": "https://jobs.itu.int/job/Geneva-Unpaid-Internship-Internships-&-Partnerships-Process-Innovation-and-AI-Intern/1378257955/",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -439,7 +539,7 @@
    "title": "Analyst, Content and Centre Engagement",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/New-York/Specialist--Content-and-Centre-Engagement_R4249",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -449,7 +549,7 @@
    "title": "Senior Associate, Financing Real Economy Transformation (Sustainable Finance)",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Senior-Associate--Financing-Real-Economy-Transformation--Sustainable-Finance-_R4378",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -479,7 +579,7 @@
    "title": "Assistant Manager Industry Relationships CENAM",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3897?c=iata",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -489,7 +589,7 @@
    "title": "Intern Power BI Analytics",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3850?c=iata",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -499,7 +599,7 @@
    "title": "Roster - Consultant on Smart Villages and Smart Islands (Asia-Pacific)",
    "url": "https://jobs.itu.int/job/Multiple-duty-stations-Roster-Consultant-on-Smart-Villages-and-Smart-Islands-%28Asia-Pacific%29/993659455/",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -509,17 +609,17 @@
    "title": "Account Manager, Korea and North Asia",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Regional-Manager--Partner-Development---Account-Management--Asia-Pacific_R3881",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
   {
    "id": "703d1eda6606",
    "site": "UNDP",
-   "title": "Humanitarian Affairs Analyst (Nationals Only) NOA Dec-4-26 UNOCHA Gaalkacyo, Somalia",
+   "title": "Humanitarian Affairs Analyst (Nationals Only) NOA Dec-1-26 UNOCHA Gaalkacyo, Somalia",
    "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38154",
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -539,7 +639,7 @@
    "title": "Early Careers Programme, Spring 2027 Cohort - Beijing",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Beijing/Early-Careers-Programme--Spring-2027-Cohort---Beijing_R4380",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -549,7 +649,7 @@
    "title": "Early Careers Programme, Spring 2027 Cohort – New York and San Francisco",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/New-York/Early-Careers-Programme--Spring-2027-Cohort---New-York-and-San-Francisco_R4382",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -559,7 +659,7 @@
    "title": "Early Careers Programme, Spring 2027 Cohort - Geneva",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -579,7 +679,7 @@
    "title": "Advisor, Malaria Technical and Programmatic Support",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Malaria-Technical-and-Programmatic-Support/5038",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -589,7 +689,7 @@
    "title": "Roster - Consultants for capacity and digital skills development",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Consultants-for-capacity-and-digital-skills-development/1170425755/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -599,7 +699,7 @@
    "title": "Roster - Green Digital transformation Consultant",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Green-Digital-transformation-Consultant/1152178755/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -619,7 +719,7 @@
    "title": "PhD Position in International Law (F/M/D)",
    "url": "https://erecruit.graduateinstitute.ch/recrutement/?page=advertisement_display&id=700",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -639,7 +739,7 @@
    "title": "Intern IATA Training",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3886?c=iata",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -649,7 +749,7 @@
    "title": "Manager, DDS Data Quality",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3883?c=iata",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -669,7 +769,7 @@
    "title": "Magasinier 2 à 100%",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2352",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -679,7 +779,7 @@
    "title": "Conseillère de direction adjointe ou Conseiller de direction adjoint",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2373",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -699,7 +799,7 @@
    "title": "Talent Acquisition Manager",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26340-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -709,7 +809,7 @@
    "title": "Senior Innovation Portfolio Manager",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26333-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -719,7 +819,7 @@
    "title": "Legal Officer",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26322-FT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -749,7 +849,7 @@
    "title": "Advisor, Peacebuilding",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Peacebuilding/5110",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -759,7 +859,7 @@
    "title": "Roster - Circular Economy Consultant - Asia Region",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Asia-Region/1147953755/",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -769,7 +869,7 @@
    "title": "Roster - Circular Economy Consultant - Africa Region",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Africa-Region/1147955155/",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -779,7 +879,7 @@
    "title": "Roster - Circular Economy Consultant - Latin America",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Latin-America/1147959055/",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -790,7 +890,7 @@
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2357",
    "first_seen": "2026-11-18",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -809,7 +909,7 @@
    "title": "Associate Program Officer",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26327-TA&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -909,7 +1009,7 @@
    "title": "Creative Economy Data Scientist",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26335-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -919,7 +1019,7 @@
    "title": "Advisor, Financial Systems & Digital Infrastructure",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Financial-Systems-Digital-Infrastructure-Retainer/5172",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -929,7 +1029,7 @@
    "title": "Climate Change Specialist, Green Economy (Home based Retainer) - Tashkent, Uzbekistan",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Climate-Change-Specialist-Green-Economy-Home-based-Retainer-Tashkent-Uzbekistan/5064",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -970,7 +1070,7 @@
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Cybersecurity-Programme-Consultant/1356599355/",
    "first_seen": "2026-11-17",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -989,7 +1089,7 @@
    "title": "Student Residences Manager (F/M/D)",
    "url": "https://erecruit.graduateinstitute.ch/recrutement/?page=advertisement_display&id=698",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -1000,7 +1100,7 @@
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2331",
    "first_seen": "2026-11-16",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -1009,7 +1109,7 @@
    "title": "Climate Change Senior Analyst, Carbon Markets (Home based Retainer) - Pretoria, South Africa",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Climate-Change-Senior-Analyst-Carbon-Markets-Home-based-Retainer-Pretoria-South-Africa/5069",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -1079,7 +1179,7 @@
    "title": "Traineeship – Multimedia Communications & Graphic Design",
    "url": "https://unitar.org/vacancy-announcements/traineeship-multimedia-communications-graphic-design/439",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -1129,7 +1229,7 @@
    "title": "Senior Associate, Quantum and Technology Convergence",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Lead--Quantum-Technologies---Convergence_R4267",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -1239,7 +1339,7 @@
    "title": "Agent-e-s de détention",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/228",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1250,7 +1350,7 @@
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/1528",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "baseline": true
   },
   {
@@ -1260,7 +1360,7 @@
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/1533",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "baseline": true
   },
   {
@@ -1269,7 +1369,7 @@
    "title": "ASP armé",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/1033",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1280,7 +1380,7 @@
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Senior-Associate--Communications--Forest-Future-Alliance_R4343",
    "first_seen": "2026-11-12",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -1319,7 +1419,7 @@
    "title": "Communication and Events Intern",
    "url": "https://caa.recruitee.com/o/communication-and-events-intern",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": false
   },
@@ -1379,7 +1479,7 @@
    "title": "Acheteuse ou acheteur - spécialiste marchés publics",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2254",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1389,7 +1489,7 @@
    "title": "Greffière-juriste ou greffier-juriste",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/1874",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1499,7 +1599,7 @@
    "title": "Médecin cheffe ou chef de clinique",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/518",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1589,7 +1689,7 @@
    "title": "Secrétaire 2 (auxiliaire)",
    "url": "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2336",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1749,7 +1849,7 @@
    "title": "Account Manager, Partner Strategy, Africa",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Account-Manager--Partner-Strategy--Africa_R4289",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1759,7 +1859,7 @@
    "title": "Senior Associate, Centre for Experience Economy and Cities",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/New-York/Senior-Associate--Centre-for-Experience-Economy-and-Cities_R4352-1",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1769,7 +1869,7 @@
    "title": "Senior Manager, Media",
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/New-York/Senior-Manager--Media_R4317",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1810,7 +1910,7 @@
    "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Practice-Engineer---API_R4247",
    "first_seen": "2026-11-10",
    "last_seen": "2026-11-30",
-   "active": true,
+   "active": false,
    "baseline": true
   },
   {
@@ -1859,7 +1959,7 @@
    "title": "HCM Payroll Specialist",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26305-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1909,7 +2009,7 @@
    "title": "Master Data Management Officer",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26311-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1919,7 +2019,7 @@
    "title": "Counsellor",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26317-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1929,7 +2029,7 @@
    "title": "Head, Administrative Law Section",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26185-FT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -1949,7 +2049,7 @@
    "title": "Postuler à un poste vacant à l'administration municipale",
    "url": "https://www.geneve.ch/demarches/postuler-poste-vacant-administration-municipale",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2139,7 +2239,7 @@
    "title": "Individual Contractor - Geospatial Quality Assurance, Training and Analytical Support Specialists (Geneva office based)",
    "url": "https://unitar.org/vacancy-announcements/roster/individual-contractor-geospatial-quality-assurance-training-and-analytical-support-specialists/413",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2149,7 +2249,7 @@
    "title": "Individual Contractor - Geospatial Analysts – Satellite Imagery and GIS (Geneva office based)",
    "url": "https://unitar.org/vacancy-announcements/roster/individual-contractor-geospatial-analysts-satellite-imagery-and-gis-geneva-office-based/415",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2169,7 +2269,7 @@
    "title": "Offre d'emploi - Animateur·ice·s Centres Nature… (577kB)",
    "url": "https://www.pronatura-ge.ch/sites/pronatura-ge.ch/files/2026-10/2027_offre_demploi_anim_junior_cns.pdf",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2199,7 +2299,7 @@
    "title": "Consultant/expert",
    "url": "https://jobs.itu.int/go/Special-service-agreement/8942955/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2209,7 +2309,7 @@
    "title": "Location",
    "url": "https://jobs.itu.int/go/View-all-categories/8942455/?q=&sortColumn=sort_location&sortDirection=desc",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2219,7 +2319,7 @@
    "title": "Job family",
    "url": "https://jobs.itu.int/go/View-all-categories/8942455/?q=&sortColumn=sort_department&sortDirection=desc",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2279,8 +2379,8 @@
    "title": "Senior ICT/Digital Policy, Regulatory and Market Consultant Roster",
    "url": "https://jobs.itu.int/job/Home-Based-Senior-ICTDigital-Policy%2C-Regulatory-and-Market-Consultant-Roster/951938655/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-17",
-   "active": false,
+   "last_seen": "2026-12-01",
+   "active": true,
    "baseline": true
   },
   {
@@ -2289,8 +2389,8 @@
    "title": "Disaster Preparedness Consultant Roster",
    "url": "https://jobs.itu.int/job/Home-Based-Disaster-Preparedness-Consultant-Roster/962961855/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-18",
-   "active": false,
+   "last_seen": "2026-12-01",
+   "active": true,
    "baseline": true
   },
   {
@@ -2299,8 +2399,8 @@
    "title": "Disaster Preparedness Consultant - National Emergency Telecom Plans and Mobile Early Warning",
    "url": "https://jobs.itu.int/job/Home-Based-Disaster-Preparedness-Consultant-National-Emergency-Telecom-Plans-and-Mobile-Early-Warning/941800455/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-18",
-   "active": false,
+   "last_seen": "2026-12-01",
+   "active": true,
    "baseline": true
   },
   {
@@ -2309,7 +2409,7 @@
    "title": "Child Online Protection Consultant Roster",
    "url": "https://jobs.itu.int/job/Home-Based-Child-Online-Protection-Consultant-Roster/957375555/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2319,7 +2419,7 @@
    "title": "Roster - Country Project Coordination Consultant",
    "url": "https://jobs.itu.int/job/Multiple-duty-stations-Roster-Country-Project-Coordination-Consultant/1367143655/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2329,7 +2429,7 @@
    "title": "Responsable des opérations de cybersécurité",
    "url": "https://jobs.itu.int/job/Gen%C3%A8ve-Responsable-des-op%C3%A9rations-de-cybers%C3%A9curit%C3%A9/1370275355/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2339,7 +2439,7 @@
    "title": "Roster - ITU-FCDO Technical Support and Coordination Consultant",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-ITU-FCDO-Technical-Support-and-Coordination-Consultant/1337227855/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2349,7 +2449,7 @@
    "title": "Roster - Senior ICT/Digital Consultant for the Americas",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Senior-ICTDigital-Consultant-for-the-Americas/1153253155/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2359,7 +2459,7 @@
    "title": "Roster - UX Researcher Consultant",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-UX-Researcher-Consultant/1341821555/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2369,7 +2469,7 @@
    "title": "Cybersecurity Operations Manager",
    "url": "https://jobs.itu.int/job/Geneva-Cybersecurity-Operations-Manager/1370275455/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2399,7 +2499,7 @@
    "title": "Head, Organizational Design, Workforce Planning & Talent Acquisition Division",
    "url": "https://jobs.itu.int/job/Geneva-Head%2C-Organizational-Design%2C-Workforce-Planning-&-Talent-Acquisition-Division/1374527155/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2409,7 +2509,7 @@
    "title": "Chef(fe), Design organisationnel, planification des effectifs et acquisition des talents",
    "url": "https://jobs.itu.int/job/Gen%C3%A8ve-Chef%28fe%29%2C-Design-organisationnel%2C-planification-des-effectifs-et-acquisition-des-talents/1374527255/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2419,7 +2519,7 @@
    "title": "Senior Enterprise Architect",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3879?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2429,7 +2529,7 @@
    "title": "Intern Training Center Geneva",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3878?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2439,7 +2539,7 @@
    "title": "SAP Order-to-Cash (OTC) Functional Lead",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3687?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2449,7 +2549,7 @@
    "title": "Intern, Corporate Finance",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3845?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2469,7 +2569,7 @@
    "title": "IT Contracts and Vendor Management Specialist",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3871?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2479,7 +2579,7 @@
    "title": "Head Flight Operations and Crew Training",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3872?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2499,7 +2599,7 @@
    "title": "Intern Global Aviation Data Management",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3864?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2509,7 +2609,7 @@
    "title": "Manager Customer Service",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3749?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2519,7 +2619,7 @@
    "title": "Intern Marketing",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3854?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2529,7 +2629,7 @@
    "title": "Assistant Director Economic Analysis",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3826?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2539,7 +2639,7 @@
    "title": "PPD Specialist North Asia",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3852?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2549,7 +2649,7 @@
    "title": "Manager, Learning Experience and Support",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3718?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2559,7 +2659,7 @@
    "title": "Intern, Corporate Taxation",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3734?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2659,7 +2759,7 @@
    "title": "General Interest Application - CIEL Talent Pool",
    "url": "https://cielorg.bamboohr.com/careers/111",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -2669,7 +2769,7 @@
    "title": "Legal Fellowship",
    "url": "https://cielorg.bamboohr.com/careers/112",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "active": true,
    "baseline": true
   },
@@ -8134,7 +8234,247 @@
    "place": false
   },
   "https://hrms.iucn.org/iresy/index.cfm?event=vac.offline.download&offline_vacancy_id=6909": {
-   "fail": 1
+   "fail": 2
+  },
+  "https://caa.recruitee.com/o/stagiaire-analyse-de-lempreinte-carbone-modelisation-2027-1s": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2451": {
+   "job": true,
+   "topic": false,
+   "place": true
+  },
+  "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2450": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2449": {
+   "job": true,
+   "topic": false,
+   "place": true
+  },
+  "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2404": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2446": {
+   "job": true,
+   "topic": false,
+   "place": true
+  },
+  "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2444": {
+   "job": true,
+   "topic": false,
+   "place": true
+  },
+  "https://www.ge.ch/offres-emploi-etat-geneve/liste-offres/2388": {
+   "job": true,
+   "topic": false,
+   "place": true
+  },
+  "https://news.un.org/feed/view/en/story/2026/11/1168905": {
+   "job": false,
+   "topic": false,
+   "place": false
+  },
+  "https://news.un.org/feed/view/en/story/2026/11/1168903": {
+   "job": false,
+   "topic": false,
+   "place": false
+  },
+  "https://news.un.org/feed/view/en/story/2026/11/1168904": {
+   "job": false,
+   "topic": false,
+   "place": false
+  },
+  "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26325-TA&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605234&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": false,
+   "place": false
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605239&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604356&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605199&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604759&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604839&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605040&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": false,
+   "place": true
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604665&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604671&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2604668&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Strategic-Communications/5351": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://careers.unops.org/careersmarketplace/JobDetail/Analista-de-Aseguramiento-de-la-Calidad-de-Productos-Farmac-uticos/5359": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://careers.unops.org/careersmarketplace/JobDetail/Civil-Engineer/5382": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://erecruit.graduateinstitute.ch/recrutement/?page=advertisement_display&id=702": {
+   "job": true,
+   "topic": false,
+   "place": true
+  },
+  "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/New-York/Senior-Manager--Marketing-Services-and-Brand_R4373": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/New-York/ECP-Spring-2027---Outcome-Based-Care-Initiative-Centre-for-Health-and-Healthcare_R4390": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/job/Geneva/Specialist--Bioeconomy-Initiative_R4299": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602425&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602427&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602426&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602424&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602423&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602417&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602414&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602413&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602412&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602410&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38353": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38348": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38343": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/34911": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/37611": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38361": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/37733": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://hrms.iucn.org/iresy/index.cfm?event=vac.show&vacId=11771&lang=en": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://jobs.dayforcehcm.com/en-GB/wwfint/EXTERNAL/jobs/2353": {
+   "job": true,
+   "topic": true,
+   "place": false
   }
  }
 }
