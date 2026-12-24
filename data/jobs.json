@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:50:33+00:00",
+ "updated": "2026-12-24T12:55:05+00:00",
  "sites": {
   "ILO": {
    "ok": true,
@@ -15,7 +15,7 @@
   },
   "WHO": {
    "ok": true,
-   "count": 0,
+   "count": 1,
    "pending": 0,
    "baseline_done": true
   },
@@ -26,7 +26,7 @@
   },
   "UNOPS": {
    "ok": true,
-   "count": 9,
+   "count": 8,
    "pending": 0,
    "baseline_done": true
   },
@@ -77,7 +77,7 @@
   },
   "UNDP": {
    "ok": true,
-   "count": 0,
+   "count": 1,
    "pending": 0,
    "baseline_done": true
   },
@@ -174,9 +174,8 @@
    "baseline_done": true
   },
   "État de Genève (ge.ch)": {
-   "ok": true,
-   "count": 55,
-   "pending": 0,
+   "ok": false,
+   "message": "Page.goto: Timeout 45000ms exceeded.",
    "baseline_done": true
   },
   "CAGI": {
@@ -203,12 +202,72 @@
   },
   "WIPO": {
    "ok": true,
-   "count": 12,
+   "count": 11,
    "pending": 0,
    "baseline_done": true
   }
  },
  "jobs": [
+  {
+   "id": "b1bece78c5f8",
+   "site": "WHO",
+   "title": "Programme Officer",
+   "url": "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2603903&tz=GMT%2B00%3A00&tzname=UTC",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "f33819d84c28",
+   "site": "UNDP",
+   "title": "Business and Human Rights Specialist (Home-Based ) (Open to all applicants) IPSA-10 Dec-30-26 UNDP Geneve, Switzerland",
+   "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38398",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "797e02610e8e",
+   "site": "ITU",
+   "title": "Programme Administrator",
+   "url": "https://jobs.itu.int/job/Bangkok-Programme-Administrator/1382221455/",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "0848ff7dca6c",
+   "site": "ITU",
+   "title": "Administrateur(trice) de programme",
+   "url": "https://jobs.itu.int/job/Bangkok-Administrateur%28trice%29-de-programme/1382221355/",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "6ea10238c9c4",
+   "site": "IATA",
+   "title": "Intern Finance and Collections",
+   "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3932?c=iata",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "active": true,
+   "baseline": false
+  },
+  {
+   "id": "036aac84d6a2",
+   "site": "IATA",
+   "title": "Intern, Digital Communications",
+   "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3933?c=iata",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "active": true,
+   "baseline": false
+  },
   {
    "id": "3cf5ec3ff3dc",
    "site": "État de Genève (ge.ch)",
@@ -265,7 +324,7 @@
    "title": "Assistant",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26365-TA&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -275,7 +334,7 @@
    "title": "Individual Contractor - Partnership agreements",
    "url": "https://unitar.org/vacancy-announcements/individual-contractor-partnership-agreements/447",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -285,17 +344,17 @@
    "title": "Assistant Workplace Operations",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3934?c=iata",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
   {
    "id": "39484545445e",
    "site": "IATA",
-   "title": "Intern Corporate Communications YMQ",
+   "title": "Intern Corporate Communications",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3930?c=iata",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -395,7 +454,7 @@
    "title": "Program Officer",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26358-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -405,7 +464,7 @@
    "title": "Advisor, Technical Assistance and Capacity Building - (Retainer)",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Technical-Assistance-and-Capacity-Building/5518",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -415,7 +474,7 @@
    "title": "Senior Economist Industry Analysis",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3927?c=iata",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -425,7 +484,7 @@
    "title": "SENIOR PROGRAMME MANAGER",
    "url": "https://caa.recruitee.com/o/senior-programme-manager",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -435,7 +494,7 @@
    "title": "IP Business Strategy Specialist",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26315-FT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -445,7 +504,7 @@
    "title": "CRM Product Manager",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26370-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -455,7 +514,7 @@
    "title": "Traineeship - Multilateral Diplomacy Programme (Core Diplomatic Training & Tailor-Made Training Programmes)",
    "url": "https://unitar.org/vacancy-announcements/traineeship-multilateral-diplomacy-programme-core-diplomatic-training-tailor-made-training/448",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -495,7 +554,7 @@
    "title": "Operational Planning Support Consultant",
    "url": "https://jobs.itu.int/job/Geneva-Operational-Planning-Support-Consultant/1381564255/",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -535,7 +594,7 @@
    "title": "Administration Associate (Support Services)",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Administration-Associate-Support-Services/5563",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -545,7 +604,7 @@
    "title": "Advisor, Innovations",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Innovation-Retainer/5426",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -555,7 +614,7 @@
    "title": "Administrateur(trice) de programme",
    "url": "https://jobs.itu.int/job/Panama-City-Administrateur%28trice%29-de-programme/1381496155/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -565,7 +624,7 @@
    "title": "Programme Administrator",
    "url": "https://jobs.itu.int/job/Panama-City-Programme-Administrator/1381496255/",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -586,7 +645,7 @@
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Child-Safeguarding-Specialist-Retainer/5476",
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-23",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -655,7 +714,7 @@
    "title": "Advisor, Harmonized System (HS) Codes Revision",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Advisor-Harmonized-System-HS-Codes-Revision/5441",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -675,7 +734,7 @@
    "title": "Legal Officer, ESARO, Nairobi ,Kenya",
    "url": "https://hrms.iucn.org/iresy/index.cfm?event=vac.show&vacId=11862&lang=en",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -685,7 +744,7 @@
    "title": "Finance & Business Operations Intern",
    "url": "https://hrms.iucn.org/iresy/index.cfm?event=vac.show&vacId=11854&lang=en",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -695,7 +754,7 @@
    "title": "Talent Acquisition Officer",
    "url": "https://jobs.itu.int/job/Geneva-Talent-Acquisition-Officer/1381037955/",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -705,7 +764,7 @@
    "title": "Administrateur(trice) chargé(e) de l'acquisition de talents",
    "url": "https://jobs.itu.int/job/Gen%C3%A8ve-Administrateur%28trice%29-charg%C3%A9%28e%29-de-l&apos;acquisition-de-talents/1381038055/",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -715,7 +774,7 @@
    "title": "Intern Customer Experience/Digital Experience",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3917?c=iata",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -725,7 +784,7 @@
    "title": "Intern IATA Consulting",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3926?c=iata",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -765,7 +824,7 @@
    "title": "Assistant (80%)",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26329-TA_FIT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -775,7 +834,7 @@
    "title": "Senior Director, IP for Innovators Department",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26356-FT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -795,7 +854,7 @@
    "title": "Director, Strategic Partnerships and External Engagement - D1",
    "url": "https://unitar.org/vacancy-announcements/director-strategic-partnerships-and-external-engagement-d1/445",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -805,7 +864,7 @@
    "title": "Director, Programmes - D1",
    "url": "https://unitar.org/vacancy-announcements/director-programmes-d1/443",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -815,7 +874,7 @@
    "title": "Unpaid Internship - AI Agents for OCIO Operations and Scheduling Support Intern",
    "url": "https://jobs.itu.int/job/Geneva-Unpaid-Internship-AI-Agents-for-OCIO-Operations-and-Scheduling-Support-Intern/1380944655/",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -825,7 +884,7 @@
    "title": "Asistente de Educación en el Riesgo de Artefactos Explosivos (ERAE)",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Asistente-de-Educaci-n-en-el-Riesgo-de-Artefactos-Explosivos-ERAE/5335",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -885,7 +944,7 @@
    "title": "Assistant (80%)",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26324-TA_FIT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -895,7 +954,7 @@
    "title": "Legal Technology Officer",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26362-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -945,7 +1004,7 @@
    "title": "Catalytic Finance Specialist, India (Re-advertisement)",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Catalytic-Finance-Specialist-India/5501",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -955,7 +1014,7 @@
    "title": "Chief of Information and Communication Technology Section – P5",
    "url": "https://unitar.org/vacancy-announcements/chief-information-and-communication-technology-section-p5/446",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -966,7 +1025,7 @@
    "url": "https://jobs.itu.int/job/Geneva-Head%2C-Capital-Projects-and-Operations/1380408855/",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-23",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -976,7 +1035,7 @@
    "url": "https://jobs.itu.int/job/Gen%C3%A8ve-Chef%28fe%29%2C-Projets-d&apos;investissement-et-op%C3%A9rations/1380408755/",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-23",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -985,7 +1044,7 @@
    "title": "Senior Vice President, CHRO",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3919?c=iata",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -995,7 +1054,7 @@
    "title": "Senior Vice President, Strategic Intelligence",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3918?c=iata",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1005,7 +1064,7 @@
    "title": "Specialist Data Quality",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3903?c=iata",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1155,7 +1214,7 @@
    "title": "Advisor, Partnerships",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Partnerships-Advisor/5456",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1245,7 +1304,7 @@
    "title": "Consultant(e) en philanthropie, fondations suisses 2027",
    "url": "https://caa.recruitee.com/o/consultante-en-philanthropie-fondations-suisses-2027",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1285,7 +1344,7 @@
    "title": "ISS Operations Support Specialist",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3700?c=iata",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1295,7 +1354,7 @@
    "title": "STAGIAIRE FUNDRAISING & PARTENARIATS (6–9 mois)",
    "url": "https://caa.recruitee.com/o/stagiaire-fundraising-partenariats-69-mois",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1455,7 +1514,7 @@
    "title": "Capacity Building Specialist",
    "url": "https://careers.unops.org/careersmarketplace/JobDetail/Capacity-Building-Specialist/5399",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1475,7 +1534,7 @@
    "title": "Senior Accountant",
    "url": "https://cielorg.bamboohr.com/careers/136",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1545,7 +1604,7 @@
    "title": "Lead Economist",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26338-FT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1555,7 +1614,7 @@
    "title": "Senior Legal Officer",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26359-FT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1655,7 +1714,7 @@
    "title": "Post-Doctoral Researcher in Social Anthropology (F/M/D)",
    "url": "https://erecruit.graduateinstitute.ch/recrutement/?page=advertisement_display&id=703",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1665,7 +1724,7 @@
    "title": "Doctoral Researcher in Social Anthropology (F/M/D)",
    "url": "https://erecruit.graduateinstitute.ch/recrutement/?page=advertisement_display&id=704",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1675,7 +1734,7 @@
    "title": "Contract Specialist IATA Consulting",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3899?c=iata",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1775,7 +1834,7 @@
    "title": "STAGIAIRE ANALYSE DE L'EMPREINTE CARBONE & MODÉLISATION 2027 1S",
    "url": "https://caa.recruitee.com/o/stagiaire-analyse-de-lempreinte-carbone-modelisation-2027-1s",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1826,7 +1885,7 @@
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26319-FIT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-23",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -1835,7 +1894,7 @@
    "title": "Application Operations Analyst",
    "url": "https://wipo.taleo.net/careersection/wp_2/jobdetail.ftl?job=26339-FT_LT&tz=GMT%2B00%3A00&tzname=UTC",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -1985,7 +2044,7 @@
    "title": "Head of Science",
    "url": "https://hrms.iucn.org/iresy/index.cfm?event=vac.show&vacId=11834&lang=en",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2065,7 +2124,7 @@
    "title": "Roster - Consultant on Smart Villages and Smart Islands (Asia-Pacific)",
    "url": "https://jobs.itu.int/job/Multiple-duty-stations-Roster-Consultant-on-Smart-Villages-and-Smart-Islands-%28Asia-Pacific%29/993659455/",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2155,7 +2214,7 @@
    "title": "Roster - Consultants for capacity and digital skills development",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Consultants-for-capacity-and-digital-skills-development/1170425755/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2165,7 +2224,7 @@
    "title": "Roster - Green Digital transformation Consultant",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Green-Digital-transformation-Consultant/1152178755/",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2185,7 +2244,7 @@
    "title": "PhD Position in International Law (F/M/D)",
    "url": "https://erecruit.graduateinstitute.ch/recrutement/?page=advertisement_display&id=700",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2205,7 +2264,7 @@
    "title": "Intern IATA Training",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3886?c=iata",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2325,7 +2384,7 @@
    "title": "Roster - Circular Economy Consultant - Asia Region",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Asia-Region/1147953755/",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2335,7 +2394,7 @@
    "title": "Roster - Circular Economy Consultant - Africa Region",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Africa-Region/1147955155/",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2345,7 +2404,7 @@
    "title": "Roster - Circular Economy Consultant - Latin America",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Circular-Economy-Consultant-Latin-America/1147959055/",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2535,7 +2594,7 @@
    "title": "Roster - Cybersecurity Programme Consultant",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Cybersecurity-Programme-Consultant/1356599355/",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2585,7 +2644,7 @@
    "title": "Roster - Internal AI Strategy, Automation and Agentic AI Enablement Consultant",
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Internal-AI-Strategy%2C-Automation-and-Agentic-AI-Enablement-Consultant/1361937355/",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": false
   },
@@ -2656,7 +2715,7 @@
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Digital-Inclusion-Consultant/1356218155/",
    "first_seen": "2026-11-14",
    "last_seen": "2026-12-23",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -2746,7 +2805,7 @@
    "url": "https://jobs.itu.int/job/Home-Based-Roster-Innovation-Ecosystem-Consultant/1364924755/",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-23",
-   "active": true,
+   "active": false,
    "baseline": false
   },
   {
@@ -3705,7 +3764,7 @@
    "title": "Individual Contractor - Geospatial Quality Assurance, Training and Analytical Support Specialists (Geneva office based)",
    "url": "https://unitar.org/vacancy-announcements/roster/individual-contractor-geospatial-quality-assurance-training-and-analytical-support-specialists/413",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -3715,7 +3774,7 @@
    "title": "Individual Contractor - Geospatial Analysts – Satellite Imagery and GIS (Geneva office based)",
    "url": "https://unitar.org/vacancy-announcements/roster/individual-contractor-geospatial-analysts-satellite-imagery-and-gis-geneva-office-based/415",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -3735,7 +3794,7 @@
    "title": "Offre d'emploi - Animateur·ice·s Centres Nature… (577kB)",
    "url": "https://www.pronatura-ge.ch/sites/pronatura-ge.ch/files/2026-10/2027_offre_demploi_anim_junior_cns.pdf",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -3765,7 +3824,7 @@
    "title": "Consultant/expert",
    "url": "https://jobs.itu.int/go/Special-service-agreement/8942955/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -3775,7 +3834,7 @@
    "title": "Location",
    "url": "https://jobs.itu.int/go/View-all-categories/8942455/?q=&sortColumn=sort_location&sortDirection=desc",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -3785,7 +3844,7 @@
    "title": "Job family",
    "url": "https://jobs.itu.int/go/View-all-categories/8942455/?q=&sortColumn=sort_department&sortDirection=desc",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -3965,8 +4024,8 @@
    "title": "Head, Organizational Design, Workforce Planning & Talent Acquisition Division",
    "url": "https://jobs.itu.int/job/Geneva-Head%2C-Organizational-Design%2C-Workforce-Planning-&-Talent-Acquisition-Division/1374527155/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-24",
+   "active": true,
    "baseline": true
   },
   {
@@ -3975,8 +4034,8 @@
    "title": "Chef(fe), Design organisationnel, planification des effectifs et acquisition des talents",
    "url": "https://jobs.itu.int/job/Gen%C3%A8ve-Chef%28fe%29%2C-Design-organisationnel%2C-planification-des-effectifs-et-acquisition-des-talents/1374527255/",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-24",
+   "active": true,
    "baseline": true
   },
   {
@@ -4015,7 +4074,7 @@
    "title": "Intern, Corporate Finance",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3845?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -4035,7 +4094,7 @@
    "title": "IT Contracts and Vendor Management Specialist",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3871?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -4045,7 +4104,7 @@
    "title": "Head Flight Operations and Crew Training",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3872?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -4066,7 +4125,7 @@
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3864?c=iata",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-23",
-   "active": true,
+   "active": false,
    "baseline": true
   },
   {
@@ -4075,7 +4134,7 @@
    "title": "Manager Customer Service",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3749?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -4086,7 +4145,7 @@
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3854?c=iata",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-23",
-   "active": true,
+   "active": false,
    "baseline": true
   },
   {
@@ -4145,7 +4204,7 @@
    "title": "Senior Manager, DDS Operations",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3813?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -4165,7 +4224,7 @@
    "title": "Assistant Manager Supply Chain and MRO Operations",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3781?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -4185,7 +4244,7 @@
    "title": "Intern Standardization Participation",
    "url": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3768?c=iata",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -4225,7 +4284,7 @@
    "title": "General Interest Application - CIEL Talent Pool",
    "url": "https://cielorg.bamboohr.com/careers/111",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -4235,7 +4294,7 @@
    "title": "Legal Fellowship",
    "url": "https://cielorg.bamboohr.com/careers/112",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "active": true,
    "baseline": true
   },
@@ -13468,6 +13527,146 @@
    "job": true,
    "topic": true,
    "place": true
+  },
+  "https://jobs.fao.org/careersection/fao_external/jobdetail.ftl?job=2602577&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38796": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38803": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38398": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38787": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38759": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38782": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38588": {
+   "job": true,
+   "topic": false,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38789": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38794": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38786": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38793": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38797": {
+   "job": true,
+   "topic": false,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38804": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38757": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://hrms.iucn.org/iresy/index.cfm?event=vac.show&vacId=11875&lang=en": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://news.un.org/feed/view/en/story/2026/12/1169066": {
+   "job": false,
+   "topic": false,
+   "place": false
+  },
+  "https://news.un.org/feed/view/en/story/2026/12/1169065": {
+   "job": false,
+   "topic": false,
+   "place": false
+  },
+  "https://news.un.org/feed/view/en/story/2026/12/1169064": {
+   "job": false,
+   "topic": false,
+   "place": false
+  },
+  "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3932?c=iata": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3933?c=iata": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://jobs.itu.int/job/Bangkok-Programme-Administrator/1382221455/": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://jobs.itu.int/job/Bangkok-Administrateur%28trice%29-de-programme/1382221355/": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2603903&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": true
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605623&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605676&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://careers.who.int/careersection/ex/jobdetail.ftl?job=2605672&tz=GMT%2B00%3A00&tzname=UTC": {
+   "job": true,
+   "topic": true,
+   "place": false
+  },
+  "https://careers.unops.org/careersmarketplace/JobDetail/Driver/5013": {
+   "job": true,
+   "topic": true,
+   "place": false
   }
  }
 }
